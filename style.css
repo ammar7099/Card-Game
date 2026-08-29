@@ -1,0 +1,53 @@
+body {
+    text-align: center;
+    font-family: Arial;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.image {
+    width: 33.33%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+h1 {
+    padding: 15px 30px;
+    font-size: 40px;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+    border-radius: 50px;
+    display: inline-block;
+}
+
+button {
+   padding: 10px 25px;
+   font-size: 18px;
+   background-color: black;
+   color: white;
+   cursor: pointer;
+   border-radius: 30px;
+}
+
+#output {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.message {
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 50px;
+    display: block;
+    width: fit-content;
+    margin: 20px auto;
+}

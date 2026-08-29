@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Guess To Win</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Guess To Win! 🎯</h1>
+
+    <p class="message">Click each card and try your luck!</p>
+
+    <div class="container">
+
+        <div class="image" id="image1">
+            <img src="./images/card-back.jpg" onclick="onClick(1)" height="300px">
+        </div>
+
+        <div class="image" id="image2">
+            <img src="./images/card-back.jpg" onclick="onClick(2)" height="300px">
+        </div>
+
+        <div class="image" id="image3">
+            <img src="./images/card-back.jpg" onclick="onClick(3)" height="300px">
+        </div>
+
+        <div class="image" id="image4">
+            <img src="./images/card-back.jpg" onclick="onClick(4)" height="300px">
+        </div>
+
+        <div class="image" id="image5">
+            <img src="./images/card-back.jpg" onclick="onClick(5)" height="300px">
+        </div>
+
+        <div class="image" id="image6">
+            <img src="./images/card-back.jpg" onclick="onClick(6)" height="300px">
+        </div>
+
+    </div>
+
+    <p id="output"></p>
+
+    <button onclick="resetGame()">Reset Game 🔄️</button>
+
+    <script src="index.js"></script>
+
+</body>
+
+</html>
